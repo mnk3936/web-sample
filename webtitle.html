@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thynkculture</title>
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="logo.svg">
+
+    <!-- Google Fonts Import -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
+
+    <style>
+        /* CSS Reset */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        /* Lock page to single screen viewport */
+        body, html {
+            height: 100vh;
+            width: 100vw;
+            background-color: #0c0c0c;
+            color: #ffffff;
+            font-family: 'Google Sans', 'Plus Jakarta Sans', -apple-system, sans-serif;
+            overflow: hidden; 
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        /* Ambient center background glow */
+        .background-glow {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 50vw;
+            height: 50vw;
+            background: radial-gradient(circle, rgba(255,255,255,0.02) 0%, rgba(0,0,0,0) 70%);
+            z-index: 1;
+            pointer-events: none;
+        }
+
+        /* Main layout container */
+        .hero-container {
+            position: relative;
+            z-index: 2;
+            text-align: center;
+            max-width: 950px;
+            padding: 0 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        /* Header Logo Unit */
+        .logo-wrapper {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 12px;
+            margin-bottom: 50px;
+        }
+
+        .brand-logo {
+            height: 26px;
+            width: auto;
+            display: block;
+        }
+
+        .divider {
+            width: 1px;
+            height: 22px;
+            background-color: rgba(255, 255, 255, 0.25);
+        }
+
+        .brand-text {
+            text-align: left;
+            font-size: 0.72rem;
+            line-height: 1.1;
+            font-weight: 500;
+            letter-spacing: -0.01em;
+            color: #ffffff;
+            text-transform: lowercase;
+        }
+
+        /* Typography */
+        h1 {
+            font-size: clamp(2rem, 4.2vw, 3.6rem);
+            font-weight: 400; 
+            line-height: 1.22;
+            letter-spacing: -0.035em;
+            margin-bottom: 60px;
+        }
+
+        .text-dimmed {
+            color: #555555; 
+        }
+
+        /* Outline Button */
+        .btn-outline {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            padding: 14px 28px;
+            background-color: transparent;
+            color: #ffffff;
+            border: 1px solid #2d2d2d;
+            border-radius: 50px;
+            font-size: 0.95rem;
+            font-weight: 400;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            cursor: pointer;
+        }
+
+        .btn-outline:hover {
+            border-color: #666666;
+            background-color: rgba(255, 255, 255, 0.04);
+        }
+
+        /* Responsive Line Breaks */
+        @media (min-width: 768px) {
+            .desktop-break {
+                display: block;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="background-glow"></div>
+    
+    <main class="hero-container">
+        
+        <!-- Centered Logo Unit with Vertical Divider and 2-line Text -->
+        <div class="logo-wrapper">
+            <img src="logo.svg" alt="Thynkculture Logo" class="brand-logo">
+            <div class="divider"></div>
+            <div class="brand-text">
+                thynk<br>culture
+            </div>
+        </div>
+
+        <h1>
+            Thynkculture is where cultural insight <span class="desktop-break">meets creative craft. It delivers a leap</span> 
+            in how your brand is <span class="text-dimmed">understood, felt, <span class="desktop-break">and shared.</span></span>
+        </h1>
+
+        <a href="https://wa.me/918606462015" target="_blank" rel="noopener noreferrer" class="btn-outline">
+            Contact us &rarr;
+        </a>
+
+    </main>
+
+</body>
+</html>
